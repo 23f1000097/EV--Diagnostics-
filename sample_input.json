@@ -1,0 +1,29 @@
+{
+  "SoC": 82.5,
+  "SoH": 96.3,
+  "Battery_Voltage": 348.7,
+  "Battery_Current": 42.1,
+  "Battery_Temperature": 32.4,
+  "Charge_Cycles": 420,
+  "Motor_Temperature": 68.2,
+  "Motor_Vibration": 0.34,
+  "Motor_Torque": 145.8,
+  "Motor_RPM": 5200,
+  "Power_Consumption": 22.7,
+  "Brake_Pad_Wear": 12.5,
+  "Brake_Pressure": 78.3,
+  "Reg_Brake_Efficiency": 88.6,
+  "Tire_Pressure": 34.2,
+  "Tire_Temperature": 41.5,
+  "Suspension_Load": 580,
+  "Ambient_Temperature": 29.4,
+  "Ambient_Humidity": 58.7,
+  "Load_Weight": 185,
+  "Driving_Speed": 63.4,
+  "Distance_Traveled": 122.8,
+  "Idle_Time": 6.5,
+  "Route_Roughness": 2.1,
+  "Maintenance_Type": 1
+}
+
+
